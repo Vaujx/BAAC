@@ -94,4 +94,4 @@ web: gunicorn App:app
 
 ## License
 
-No license specified yet. Consider adding one (e.g., MIT) if you plan to open-source this project.
+MIT LICENSE
