@@ -68,7 +68,7 @@ ADMIN_KEY=your_admin_key
 ADMIN_PASS=your_admin_password
 ```
 
-> ⚠️ **Security note:** The current `App.py` has some credentials (database URL, admin defaults, email app password) hardcoded as fallback values in the source. Before deploying or sharing this repo publicly, move all secrets to environment variables only, remove the hardcoded fallbacks, rotate any exposed credentials, and add `.env` to `.gitignore`.
+> ⚠️ **Security note:** The current `App.py` has some credentials (database URL, admin defaults, email app password) hardcoded as fallback values in the source. Before deploying or cloning the project publicly, move all secrets to environment variables only, remove the hardcoded fallbacks, rotate any exposed credentials, and add `.env` to `.gitignore`.
 
 ### Run locally
 
